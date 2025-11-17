@@ -1,16 +1,17 @@
-# local_notification
+# Flutter Local Notification App
 
-A new Flutter project.
+A simple Flutter project demonstrating how to implement **local notifications** using the `flutter_local_notifications` plugin.  
+This project initializes the notification system, creates a notification channel, and triggers a notification when a button is pressed.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Local notifications on Android & iOS
+- Notification channels (Android)
+- High priority notifications
+- Reusable notification service (`NotiService`)
+- Clean architecture: service separated from UI
+- Works on Android 6.0+ and iOS 10+
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
