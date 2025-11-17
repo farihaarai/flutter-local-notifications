@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:local_notification/noti_service.dart';
+import 'package:local_notification/services/noti_service.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});

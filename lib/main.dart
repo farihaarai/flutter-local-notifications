@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:local_notification/home_page.dart';
-import 'package:local_notification/noti_service.dart';
+import 'package:local_notification/screens/home_page.dart';
+import 'package:local_notification/services/noti_service.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
